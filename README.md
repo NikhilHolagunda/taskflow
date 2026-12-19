@@ -5,9 +5,27 @@ A full-stack kanban task manager with authentication, drag-and-drop, and a Postg
 > **Stack:** React 18 + Vite · FastAPI (Python 3.11) · PostgreSQL 15 · JWT auth · dnd-kit
 
 ## Live demo
-- Frontend: `https://taskflow-nikhil.vercel.app`
+- Frontend: https://taskflow-rho-neon.vercel.app (demo mode: works in the browser with no server)
 - API: `https://taskflow-api.onrender.com`
 - API docs: `https://taskflow-api.onrender.com/docs` (auto-generated Swagger)
+
+## Start here (Windows, one click)
+
+1. Install and open [Docker Desktop](https://www.docker.com/products/docker-desktop/).
+2. Double-click **`Start TaskFlow.bat`**. The first start takes a few minutes.
+3. Your browser opens http://localhost:5173. Register any email and password.
+4. When you are done, double-click **`Stop TaskFlow.bat`**. Your tasks are kept.
+
+## Tests
+
+Every push and pull request runs the backend tests (against a real PostgreSQL) and the frontend build
+on GitHub Actions. To run the backend tests yourself:
+
+```bash
+cd backend
+pip install -r requirements-dev.txt
+python -m pytest            # needs PostgreSQL on localhost:5432 (docker compose up db)
+```
 
 ## Screenshots
 *(Add screenshots after first deploy: `docs/board.png`, `docs/login.png`)*
